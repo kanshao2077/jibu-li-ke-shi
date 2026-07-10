@@ -1,0 +1,4 @@
+interface:
+  display_name: "吉卜力可视"
+  short_description: "将中文文本转换为自然水彩感动态单页网页，并适配大屏展示"
+  default_prompt: "Use $jibu-li-ke-shi to turn the following text into a responsive Chinese HTML visualization: [paste text]."
